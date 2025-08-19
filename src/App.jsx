@@ -48,7 +48,7 @@ const [playerNames, setPlayerNames] = useState([]); //empty player array
         {step === 'intro' && (
           <> 
             <img src={dart_board} className="Dart-board" alt='dart-board'/>
-            <div className="player-select">
+            <div className="dropdown-score select">
             <label htmlFor="playerCount">Number of Players:</label>
 
             <select
@@ -63,7 +63,7 @@ const [playerNames, setPlayerNames] = useState([]); //empty player array
               ))}
             </select>
     </div>
-            <button className="App-link" onClick={handleStartSetup}>
+            <button className="button" onClick={handleStartSetup}>
               Next
             </button>
           </>
@@ -71,7 +71,7 @@ const [playerNames, setPlayerNames] = useState([]); //empty player array
       
         {step === 'name-entry' && (
           <div className="dropdown-score select">
-            <h>Enter Player Names</h>
+            <h>Enter Player Names:</h>
             <div>
 
             </div>
@@ -85,7 +85,7 @@ const [playerNames, setPlayerNames] = useState([]); //empty player array
                 className="name-input"
               />
             ))}
-            <button className="App-link" onClick={handleStartGame}>
+            <button className="button" onClick={handleStartGame}>
               Begin Game
             </button>
           </div>

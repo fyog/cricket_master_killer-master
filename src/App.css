@@ -5,19 +5,18 @@
 .App-header {
   background-color: #a4d6ff;
   min-height: 100vh;
-  min-height: 100vh;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(20px + 2vmin);
-  color: #000000;
+  color: linear-gradient(145deg, #000000, #3d3d3d);
 }
 
 .subheader {
   display: inline-block;      /* shrink to fit content */
   padding: 10px 20px;
   font-size: calc(20px + 2vmin);
-  color: #000000;
+  color: linear-gradient(145deg, #000000, #3d3d3d);
   background: #a4d6ff;        /* optional, for visibility */
   border-radius: 8px;         /* optional rounded corners */
   text-align: center;         /* center text inside */
@@ -32,14 +31,14 @@
 }
 
 .stats {
-    background: #1e1e1e;
+    background: linear-gradient(145deg, #000000, #3d3d3d);
+
   padding: 15px 20px;
-  border: 1px solid #444;
   border-radius: 10px;
   color: white;
 }
 .App-link {
-  background-color:#000000;
+  background-color:linear-gradient(145deg, #000000, #3d3d3d);
   color: #ffffff;
 }
 
@@ -68,7 +67,8 @@ button.App-link {
 }
 
 .player-card {
-  background: #1e1e1e;
+ 
+
   padding: 15px 20px;
   border-radius: 10px;
   color: white;
@@ -81,6 +81,7 @@ button.App-link {
 
 .player-card ul {
   list-style: none;
+
   padding: 0;
   margin: 0;
 }
@@ -109,9 +110,8 @@ button.App-link {
 }
 
 .player-card {
-  background: #1e1e1e;
+  background: linear-gradient(145deg, #000000, #3d3d3d);
   padding: 15px 20px;
-  border: 1px solid #444;
   border-radius: 10px;
   color: white;
 }
@@ -124,7 +124,7 @@ button.App-link {
 
 /* General button style */
 button, select {
-  background-color: #000000; /* Green background */
+  background-color: #000000; 
   border: none;
   color: white;
   padding: 12px 24px;
@@ -138,6 +138,19 @@ button, select {
   cursor: pointer;
   transition: background-color 0.3s ease, box-shadow 0.3s ease;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.button {
+  background:linear-gradient(145deg, #000000, #3d3d3d);
+  color: white;
+  padding: 12px 24px;
+  margin: 6px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 35px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
 }
 
 /* Hover state */
@@ -231,6 +244,7 @@ button, select {
 
 }
 .dropdown-score select {
+  background: linear-gradient(145deg, #000000, #3d3d3d);
   background-color: #000000;
   color: white;
   font-size: 16px;
