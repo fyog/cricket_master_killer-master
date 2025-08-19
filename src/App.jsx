@@ -210,8 +210,9 @@ const handleScoreClick = (scoreKey, mult = 1) => {
         }
       }
     }
-    
+    if ((round / 3) % players.length) {
     setRound(prev => (prev + 0.5));
+    }
     //update the round number
     current.score = updatedScore;
     updatedPlayers[currentPlayerIndex] = current;
@@ -250,7 +251,7 @@ const handleScoreClick = (scoreKey, mult = 1) => {
   <div className = 'subheader containter'>
   <div className=".subheader">
     <div className = 'stats'>
-    <h3>Round: {round }, {currentPlayer?.name}, Throw {throwCount + 1} / 3</h3>
+    <h3>Turn: {round }, {currentPlayer?.name}, Throw {throwCount + 1} / 3</h3>
     </div>
     </div>
     <div>

@@ -75,7 +75,7 @@ button.App-link {
 }
 
 .miss {
-  background: #ff8801;
+  background: linear-gradient(145deg, #794902, #ff8800);
 
 }
 
@@ -168,7 +168,7 @@ button, select {
 .multiplier-buttons button {
   min-width: 80px;
   min-height: 40px;
-  background: linear-gradient(145deg, #000000, #000000);
+  background: linear-gradient(145deg, #000000, #3d3d3d);
   border-radius: 10px;
  
 }
@@ -179,7 +179,7 @@ button, select {
 .multiplier-buttons1 button {
   min-width: 80px;
   min-height: 40px;
-  background: linear-gradient(145deg, #3be40c, #3be40c);
+  background: linear-gradient(145deg, #154b06, #3be40c);
   border-radius: 10px;
  
 }
@@ -190,7 +190,7 @@ button, select {
 .multiplier-buttons2 button {
   min-width: 80px;
   min-height: 40px;
-  background: linear-gradient(145deg, hsl(0, 100%, 47%), hsl(0, 100%, 47%));
+  background: linear-gradient(145deg, #4b1a06, hsl(0, 100%, 47%));
   border-radius: 10px;
  
 }
@@ -200,7 +200,7 @@ button, select {
 
 /* Restart button */
 .restart-button {
-  background: linear-gradient(145deg, #6000f9, #6000f9
+  background: linear-gradient(145deg, #1d014b, #6000f9
   );
   color: linear-gradient(145deg, #000000, #000000);
   font-weight: 700;
@@ -210,9 +210,9 @@ button, select {
   color: #000000;
 }
 
-/* game controls button *
+/* game controls button */
 .undo-button {
-  background-color: #000000;
+  background: linear-gradient(145deg, #000000, #3d3d3d);
   font-weight: 700;
   font-size: 18px;
 }
