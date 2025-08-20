@@ -210,7 +210,7 @@ const handleScoreClick = (scoreKey, mult = 1) => {
         }
       }
     }
-    if ((round / 3) % players.length) {
+    if ((round.current / 3)) {
     setRound(prev => (prev + 0.5));
     }
     //update the round number
@@ -251,14 +251,14 @@ const handleScoreClick = (scoreKey, mult = 1) => {
   <div className = 'subheader containter'>
   <div className=".subheader">
     <div className = 'stats'>
-    <h3>Turn: {round }, {currentPlayer?.name}, Throw {throwCount + 1} / 3</h3>
+    <h3>Turn: {round.current}, {currentPlayer?.name}, Throw {throwCount + 1} / 3</h3>
     </div>
     </div>
     <div>
     <h3>Non-Cricket numbers:</h3>
     </div>
       {/* Singles */}
-<div className="dropdown-score">
+<div className="dropdown-score-singles">
   <h>Singles:</h>
   <select
     onChange={(e) => {
@@ -277,7 +277,7 @@ const handleScoreClick = (scoreKey, mult = 1) => {
 </div>
 
 {/* Doubles */}
-<div className="dropdown-score">
+<div className="dropdown-score-doubles">
   <h>Doubles: </h>
   <select onChange={(e) => {
   const val = Number(e.target.value);
@@ -293,7 +293,7 @@ const handleScoreClick = (scoreKey, mult = 1) => {
 </div>
 
 {/* Triples */}
-<div className="dropdown-score">
+<div className="dropdown-score-triples">
   <h>Triples: </h>
   <select onChange={(e) => {
   const val = Number(e.target.value);
@@ -334,6 +334,10 @@ const handleScoreClick = (scoreKey, mult = 1) => {
         <button onClick={() => handleScoreClick(15, 3)}>Triple 15</button>
       </div>
       <button onClick={() => {handleScoreClick("Miss", 1)}} className = "miss"> Miss </button>
+      <button onClick={() => {handleScoreClick("Bull", 1)}} className = "single-bull"> Single Bull </button>
+      <button onClick={() => {handleScoreClick("Bull", 2)}} className = "double-bull"> Double Bull </button>
+      <button className="undo-button" onClick={handleUndo}> Undo </button>
+      <button className="restart-button" onClick={onRestart}> Restart Game </button>
       <div className="player-scores">
         {players.map((player, idx) => (
           <div key={idx} className="player-card">
@@ -349,8 +353,7 @@ const handleScoreClick = (scoreKey, mult = 1) => {
         ))}
         
       </div>
-      <button className="undo-button" onClick={handleUndo}> Undo </button>
-      <button className="restart-button" onClick={onRestart}> Restart Game </button>
+      
     </div>  
   );
 }

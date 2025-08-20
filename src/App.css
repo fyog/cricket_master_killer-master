@@ -75,7 +75,7 @@ button.App-link {
 }
 
 .miss {
-  background: linear-gradient(145deg, #794902, #ff8800);
+  background: linear-gradient(145deg, #050300, #3f3f3b);
 
 }
 
@@ -222,15 +222,29 @@ button, select {
 .restart-button:hover {
   color: #000000;
 }
+.single-bull {
+  background: linear-gradient(145deg, #7e8401, #ecf367);
+
+}
+.single-bull:hover{
+  color: #000000;
+}
+.double-bull {
+  background: linear-gradient(145deg, #836502, #c89a04);
+
+}
+.double-bull:hover{
+  color: #000000;
+}
 
 /* game controls button */
 .undo-button {
-  background: linear-gradient(145deg, #000000, #3d3d3d);
+  background: linear-gradient(145deg, #f143bd, #f59dcf);
   font-weight: 700;
   font-size: 18px;
 }
 .undo-button:hover {
-  color: #39e687;
+  color: #000000;
 }
 
 
@@ -252,5 +266,40 @@ button, select {
 }
 
 .dropdown-score select:hover {
+  color:#39e687;
+}
+
+.dropdown-score-singles select {
+  background: linear-gradient(145deg, #000000, #3d3d3d);
+  background-color: #000000;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dropdown-score-singles select:hover {
+  color:#39e687;
+}
+
+.dropdown-score-doubles select {
+  background: linear-gradient(145deg, #154b06, #3be40c);
+  background-color: #154b06;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dropdown-score-doubles select:hover {
+  color:#000000;
+}
+.dropdown-score-triples select {
+  background: linear-gradient(145deg, #4b1a06, hsl(0, 100%, 47%));
+  background-color: hsl(0, 100%, 47%);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dropdown-score-triples select:hover {
   color:#39e687;
 }
